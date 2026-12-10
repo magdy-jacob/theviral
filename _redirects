@@ -1,0 +1,14 @@
+# Enforce canonical HTTPS non-www domain on Netlify
+http://theviralempire.agency/* https://theviralempire.agency/:splat 301!
+http://www.theviralempire.agency/* https://theviralempire.agency/:splat 301!
+https://www.theviralempire.agency/* https://theviralempire.agency/:splat 301!
+
+# Clean extensionless shortcuts to canonical directories
+/services /services.html 301
+/websites /websites.html 301
+/contact /contact.html 301
+/apply /apply.html 301
+
+# Redirect removed clipping service page to home
+/clippingandedit / 301
+/clippingandedit.html / 301
